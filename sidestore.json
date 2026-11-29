@@ -1,0 +1,37 @@
+{
+  "name": "دوزانك",
+  "identifier": "com.saoud.dozanak.source",
+  "subtitle": "عود تونر وإيقاعات",
+  "iconURL": "https://raw.githubusercontent.com/xx9447/dozanak-releases/main/ios-icon.png",
+  "tintColor": "#8A5A2B",
+  "apps": [
+    {
+      "name": "Dozanak",
+      "bundleIdentifier": "com.saoud.dozanak",
+      "developerName": "xx9447",
+      "subtitle": "دوزان العود والإيقاعات",
+      "localizedDescription": "دوزان العود، ٣٨٨ إيقاعًا، صانع الإيقاع، اكتشاف المقام وتعلّمه.",
+      "iconURL": "https://raw.githubusercontent.com/xx9447/dozanak-releases/main/ios-icon.png",
+      "tintColor": "#8A5A2B",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "الضبط يحتاج الميكروفون ليسمع أوتار العود ويكتشف المقام. لا يُسجَّل أي صوت ولا يُرسل لأي مكان. — The tuner listens to your strings and detects the maqam; nothing is recorded or sent anywhere."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "3",
+          "date": "2026-11-29",
+          "localizedDescription": "صانع الإيقاع: إيقاعك الأساسي وتشكيلاته، أصوات تشكّلها (غلاظة، بيز، صدى)، وأضف أصواتك من جهازك. والتحديث صار من سايد ستور.",
+          "downloadURL": "https://github.com/xx9447/dozanak-releases/releases/download/ios-v1.2.0/Dozanak-1.2.0.ipa",
+          "size": 109262231,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
