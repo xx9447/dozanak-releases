@@ -22,6 +22,15 @@
       },
       "versions": [
         {
+          "version": "1.2.1",
+          "buildVersion": "4",
+          "date": "2026-11-30",
+          "localizedDescription": "إصلاح «أضف أصواتك من جهازك»: الأصوات اللي تختارها تنضاف الحين",
+          "downloadURL": "https://github.com/xx9447/dozanak-releases/releases/download/ios-v1.2.1/Dozanak-1.2.1.ipa",
+          "size": 109260480,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.0",
           "buildVersion": "3",
           "date": "2026-11-29",
